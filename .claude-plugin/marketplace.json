@@ -1,0 +1,44 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "skill-adapter",
+  "version": "1.0.0",
+  "owner": {
+    "name": "Vincenzo Pascarella"
+  },
+  "metadata": {
+    "description": "Installs external Claude Code skills from GitHub and adapts them to your project's specific constraints."
+  },
+  "plugins": [
+    {
+      "name": "skill-adapter",
+      "description": "Install and manage external Claude Code skills from GitHub with automatic project-specific adaptations. Detects deployment targets, SDK constraints, and established patterns, then adapts skill recommendations to match your project.",
+      "repository": "https://github.com/vincenzpascarella/skill-adapter",
+      "version": "1.0.0",
+      "author": {
+        "name": "Vincenzo Pascarella"
+      },
+      "license": "MIT",
+      "category": "development",
+      "keywords": [
+        "skills",
+        "plugin-management",
+        "compatibility",
+        "adaptation",
+        "ios",
+        "swift",
+        "deployment-target",
+        "sdk",
+        "community-skills"
+      ],
+      "tags": [
+        "skills",
+        "plugin-management",
+        "compatibility",
+        "adaptation",
+        "ios",
+        "swift"
+      ],
+      "source": "./"
+    }
+  ]
+}

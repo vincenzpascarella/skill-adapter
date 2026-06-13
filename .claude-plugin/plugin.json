@@ -1,0 +1,24 @@
+{
+  "name": "skill-adapter",
+  "version": "1.0.0",
+  "description": "Install and manage external Claude Code skills from GitHub with automatic project-specific adaptations. Detects deployment targets, SDK constraints, and established patterns, then adapts skill recommendations to match your project.",
+  "author": {
+    "name": "Vincenzo Pascarella"
+  },
+  "repository": "https://github.com/vincenzpascarella/skill-adapter",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "plugin-management",
+    "compatibility",
+    "adaptation",
+    "ios",
+    "swift",
+    "deployment-target",
+    "sdk",
+    "community-skills"
+  ],
+  "skills": [
+    "./skill-adapter"
+  ]
+}
