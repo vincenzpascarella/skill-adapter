@@ -1,0 +1,36 @@
+{
+  "name": "skill-adapter",
+  "version": "1.0.0",
+  "description": "Install and manage external skills from GitHub with automatic project-specific adaptations. Detects deployment targets, SDK constraints, and established patterns, then adapts skill recommendations to match your project.",
+  "author": {
+    "name": "Vincenzo Pascarella"
+  },
+  "homepage": "https://github.com/vincenzpascarella/skill-adapter",
+  "repository": "https://github.com/vincenzpascarella/skill-adapter",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "plugin-management",
+    "compatibility",
+    "adaptation",
+    "ios",
+    "swift",
+    "deployment-target",
+    "sdk",
+    "community-skills"
+  ],
+  "skills": "./",
+  "interface": {
+    "displayName": "Skill Adapter",
+    "shortDescription": "Install external skills from GitHub with project-specific adaptations",
+    "longDescription": "Install and manage external skills from GitHub with automatic project-specific adaptations. Detects deployment targets, SDK constraints, and established patterns, then adapts skill recommendations to match your project.",
+    "developerName": "Vincenzo Pascarella",
+    "category": "Coding",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/vincenzpascarella/skill-adapter"
+  }
+}

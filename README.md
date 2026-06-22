@@ -21,9 +21,17 @@ The original skill is preserved for future updates. The adaptations document is 
 
 ## Installation
 
-### From GitHub (recommended)
+### Any agent (universal)
 
-Inside Claude Code, run:
+Works with Claude Code, Codex, Cursor, Gemini CLI, Kimi Code, OpenCode, Pi, and [60+ other agents](https://github.com/vercel-labs/skills):
+
+```bash
+npx skills add vincenzpascarella/skill-adapter
+```
+
+### Claude Code
+
+#### From GitHub (recommended)
 
 ```
 /plugin marketplace add vincenzpascarella/skill-adapter
@@ -31,13 +39,27 @@ Inside Claude Code, run:
 /reload-plugins
 ```
 
-### From a local clone
+#### From a local clone
 
 ```
 /plugin marketplace add /path/to/skill-adapter
 /plugin install skill-adapter@skill-adapter-local
 /reload-plugins
 ```
+
+### OpenCode
+
+Add to your `opencode.json`:
+
+```json
+{
+  "plugin": ["skill-adapter@git+https://github.com/vincenzpascarella/skill-adapter.git"]
+}
+```
+
+### Other agents
+
+Follow your tool's official documentation on installing Agent Skills. The skill content lives in `skill-adapter/SKILL.md`.
 
 ---
 
@@ -165,17 +187,25 @@ skill-adapter/                              Repo root
 ├── .claude-plugin/
 │   ├── marketplace.json                    Marketplace entry
 │   └── plugin.json                         Plugin manifest
-├── skill-adapter/                          Plugin content
-│   └── skills/
-│       └── skill-adapter/
-│           ├── SKILL.md                    Main skill with install/update/list flows
-│           ├── agents/
-│           │   ├── full-mode-skill-adapter-researcher.md    Agent for complete analysis
-│           │   └── delta-mode-skill-adapter-researcher.md   Agent for focused update analysis
-│           ├── hooks/
-│           │   └── check-updates.sh        Optional SessionStart update-notification hook
-│           └── templates/
-│               └── adaptations-template.md Schema for the adaptations document
+├── .codex-plugin/
+│   └── plugin.json                         Codex plugin manifest
+├── .cursor-plugin/
+│   └── plugin.json                         Cursor plugin manifest
+├── .kimi-plugin/
+│   └── plugin.json                         Kimi plugin manifest
+├── .opencode/
+│   └── plugins/
+│       └── skill-adapter.js                OpenCode plugin entry point
+├── skill-adapter/
+│   ├── SKILL.md                            Main skill with install/update/list flows
+│   ├── agents/
+│   │   ├── full-mode-skill-adapter-researcher.md    Agent for complete analysis
+│   │   └── delta-mode-skill-adapter-researcher.md   Agent for focused update analysis
+│   ├── hooks/
+│   │   └── check-updates.sh                Optional SessionStart update-notification hook
+│   └── templates/
+│       └── adaptations-template.md          Schema for the adaptations document
+├── package.json
 ├── LICENSE
 └── README.md
 ```
