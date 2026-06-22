@@ -1,0 +1,30 @@
+{
+  "name": "skill-adapter",
+  "version": "1.0.0",
+  "description": "Install and manage external skills from GitHub with automatic project-specific adaptations. Detects deployment targets, SDK constraints, and established patterns, then adapts skill recommendations to match your project.",
+  "type": "module",
+  "main": ".opencode/plugins/skill-adapter.js",
+  "author": {
+    "name": "Vincenzo Pascarella"
+  },
+  "repository": "https://github.com/vincenzpascarella/skill-adapter",
+  "license": "MIT",
+  "keywords": [
+    "pi-package",
+    "skills",
+    "plugin-management",
+    "compatibility",
+    "adaptation",
+    "ios",
+    "swift",
+    "deployment-target",
+    "sdk",
+    "community-skills"
+  ],
+  "pi": {
+    "skills": ["./skill-adapter"]
+  },
+  "skills": [
+    "./skill-adapter"
+  ]
+}
